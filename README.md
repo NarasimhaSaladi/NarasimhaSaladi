@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Narasimha Saladi. LLM inference, agents, evaluation. A network with one path lit, ending in a check mark.">
+<img src="assets/profile-banner.svg" width="100%" alt="Narasimha Saladi. LLM inference, agents, evaluation. A network with one path lit, ending in a check mark.">
 
 I build LLM inference engines and AI agents, and I measure whether they work. At Maersk I build MCP tools and LangGraph assistants for billing.
 
