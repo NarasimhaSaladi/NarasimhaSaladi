@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="840" height="220" role="img" aria-label="Narasimha Saladi, AI/ML Inference Engineer. vLLM, PyTorch, CUDA, agents, RAG, evaluation.">
+<rect x=".5" y=".5" width="839" height="219" rx="10" fill="#0c0f14" stroke="#262c36"/>
+<g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif">
+<text x="40" y="100" font-size="38" font-weight="700" fill="#f5f7fa">Narasimha Saladi</text>
+<text x="40" y="132" font-size="18" fill="#a3adba">AI/ML Inference Engineer</text>
+</g>
+<text x="40" y="168" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" fill="#ffb454">vLLM · PyTorch · CUDA · Agents · RAG · Evaluation</text>
+<g stroke="#2b3340" stroke-width="1">
+<path d="M480 76L548 42"/>
+<path d="M480 76L548 76"/>
+<path d="M480 76L548 110"/>
+<path d="M480 76L548 144"/>
+<path d="M480 76L548 178"/>
+<path d="M480 110L548 42"/>
+<path d="M480 110L548 76"/>
+<path d="M480 110L548 110"/>
+<path d="M480 110L548 144"/>
+<path d="M480 110L548 178"/>
+<path d="M480 144L548 42"/>
+<path d="M480 144L548 76"/>
+<path d="M480 144L548 110"/>
+<path d="M480 144L548 144"/>
+<path d="M480 144L548 178"/>
+<path d="M548 42L616 42"/>
+<path d="M548 42L616 76"/>
+<path d="M548 42L616 110"/>
+<path d="M548 42L616 144"/>
+<path d="M548 42L616 178"/>
+<path d="M548 76L616 42"/>
+<path d="M548 76L616 76"/>
+<path d="M548 76L616 110"/>
+<path d="M548 76L616 144"/>
+<path d="M548 76L616 178"/>
+<path d="M548 110L616 42"/>
+<path d="M548 110L616 76"/>
+<path d="M548 110L616 110"/>
+<path d="M548 110L616 144"/>
+<path d="M548 110L616 178"/>
+<path d="M548 144L616 42"/>
+<path d="M548 144L616 76"/>
+<path d="M548 144L616 110"/>
+<path d="M548 144L616 144"/>
+<path d="M548 144L616 178"/>
+<path d="M548 178L616 42"/>
+<path d="M548 178L616 76"/>
+<path d="M548 178L616 110"/>
+<path d="M548 178L616 144"/>
+<path d="M548 178L616 178"/>
+<path d="M616 42L684 76"/>
+<path d="M616 42L684 110"/>
+<path d="M616 42L684 144"/>
+<path d="M616 76L684 76"/>
+<path d="M616 76L684 110"/>
+<path d="M616 76L684 144"/>
+<path d="M616 110L684 76"/>
+<path d="M616 110L684 110"/>
+<path d="M616 110L684 144"/>
+<path d="M616 144L684 76"/>
+<path d="M616 144L684 110"/>
+<path d="M616 144L684 144"/>
+<path d="M616 178L684 76"/>
+<path d="M616 178L684 110"/>
+<path d="M616 178L684 144"/>
+<path d="M684 76L768 110"/>
+<path d="M684 110L768 110"/>
+<path d="M684 144L768 110"/>
+</g>
+<path d="M480 144L548 76L616 144L684 110L768 110" fill="none" stroke="#ffb454" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="480" cy="76" r="5.5" fill="#465163" stroke="#0c0f14" stroke-width="3"/>
+<circle cx="480" cy="110" r="5.5" fill="#465163" stroke="#0c0f14" stroke-width="3"/>
+<circle cx="480" cy="144" r="7" fill="#ffb454" stroke="#0c0f14" stroke-width="3"/>
+<circle cx="548" cy="42" r="5.5" fill="#465163" stroke="#0c0f14" stroke-width="3"/>
+<circle cx="548" cy="76" r="7" fill="#ffb454" stroke="#0c0f14" stroke-width="3"/>
+<circle cx="548" cy="110" r="5.5" fill="#465163" stroke="#0c0f14" stroke-width="3"/>
+<circle cx="548" cy="144" r="5.5" fill="#465163" stroke="#0c0f14" stroke-width="3"/>
+<circle cx="548" cy="178" r="5.5" fill="#465163" stroke="#0c0f14" stroke-width="3"/>
+<circle cx="616" cy="42" r="5.5" fill="#465163" stroke="#0c0f14" stroke-width="3"/>
+<circle cx="616" cy="76" r="5.5" fill="#465163" stroke="#0c0f14" stroke-width="3"/>
+<circle cx="616" cy="110" r="5.5" fill="#465163" stroke="#0c0f14" stroke-width="3"/>
+<circle cx="616" cy="144" r="7" fill="#ffb454" stroke="#0c0f14" stroke-width="3"/>
+<circle cx="616" cy="178" r="5.5" fill="#465163" stroke="#0c0f14" stroke-width="3"/>
+<circle cx="684" cy="76" r="5.5" fill="#465163" stroke="#0c0f14" stroke-width="3"/>
+<circle cx="684" cy="110" r="7" fill="#ffb454" stroke="#0c0f14" stroke-width="3"/>
+<circle cx="684" cy="144" r="5.5" fill="#465163" stroke="#0c0f14" stroke-width="3"/>
+<circle cx="768" cy="110" r="21" fill="#ffb454" stroke="#0c0f14" stroke-width="4"/>
+<path d="M760 111l5.5 6 11-13" fill="none" stroke="#0c0f14" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
