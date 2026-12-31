@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Narasimha Saladi. LLM inference, agents, evaluation. Switching models on one 4 GB GPU takes 107 seconds by restart and 0.4 seconds with vllm swap, drawn to scale.">
+<img src="assets/banner.svg" width="100%" alt="Narasimha Saladi. LLM inference, agents, evaluation. A network with one path lit, ending in a check mark.">
 
 I build LLM inference engines and AI agents, and I measure whether they work. At Maersk I build MCP tools and LangGraph assistants for billing.
 
