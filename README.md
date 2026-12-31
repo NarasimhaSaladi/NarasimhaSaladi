@@ -1,8 +1,8 @@
-<img src="assets/profile-banner.svg" width="100%" alt="Narasimha Saladi. LLM inference, agents, evaluation. A network with one path lit, ending in a check mark.">
+<img src="assets/inference-engineer.svg" width="100%" alt="Narasimha Saladi, AI/ML Inference Engineer. vLLM, PyTorch, CUDA, agents, RAG, evaluation.">
 
-I build LLM inference engines and AI agents, and I measure whether they work. At Maersk I build MCP tools and LangGraph assistants for billing.
+I'm an AI/ML inference engineer. I build LLM inference engines, AI agents and RAG systems, fine-tune small models, and measure whether they work.
 
-In my own time I work on LLM serving, desktop agents and small-model training, mostly on a 4 GB laptop GPU.
+Most of the projects below were built and tested on a 4 GB laptop GPU.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-narasimha--saladi-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/narasimha-saladi) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-open--jev-FFB454?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/NarasimhaSaladi/open-jev)
 
