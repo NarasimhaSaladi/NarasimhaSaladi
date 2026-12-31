@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="840" height="220" role="img" aria-label="Narasimha Saladi. LLM inference, agents, evaluation. Switching models on one 4 GB GPU: 107 seconds by restart, 0.4 seconds with vllm swap.">
+  <rect x=".5" y=".5" width="839" height="219" rx="10" fill="#0c0f14" stroke="#262c36"/>
+  <g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif">
+    <text x="40" y="92" font-size="38" font-weight="700" fill="#f5f7fa">Narasimha Saladi</text>
+    <text x="40" y="124" font-size="18" fill="#a3adba">LLM inference, agents, evaluation.</text>
+  </g>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">
+    <text x="40" y="164" fill="#ffb454">AI/ML Backend Engineer, Maersk</text>
+    <text x="470" y="58" fill="#a3adba">Switching models on one 4 GB GPU</text>
+    <text x="470" y="96" fill="#a3adba">restart</text>
+    <text x="800" y="96" fill="#f5f7fa" text-anchor="end">107 s</text>
+    <rect x="470" y="105" width="330" height="14" rx="2" fill="#3a4351"/>
+    <text x="470" y="152" fill="#ffb454">vllm swap</text>
+    <text x="800" y="152" fill="#ffb454" text-anchor="end">0.4 s</text>
+    <rect x="470" y="161" width="330" height="14" rx="2" fill="#161b23"/>
+    <rect x="470" y="161" width="1.3" height="14" fill="#ffb454"/>
+  </g>
+</svg>
